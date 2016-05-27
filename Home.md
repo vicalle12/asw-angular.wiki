@@ -1,6 +1,11 @@
 # Dificultades
 * **Angular:** Nos ha costado mucho empezar con Angular ya que no teníamos conocimientos previos y no entendíamos la estructura que hacía funcionar el proyecto.
 
+* **Login:** Hemos encontrado dificultades para hacer el login, guardar el token. Para poder usarla despues para hacer los post de contributions y de comments.
+
+# 28/05/2016
+- Victor del Valle | 3h 
+
 # 24/05/2016
 - Victor del Valle | 2h
 - Felix Hortelano | 2h
