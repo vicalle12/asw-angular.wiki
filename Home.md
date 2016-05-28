@@ -4,7 +4,7 @@
 * **Login:** Hemos encontrado dificultades para hacer el login, guardar el token. Para poder usarla despues para hacer los post de contributions y de comments.
 
 # 28/05/2016
-- Victor del Valle | 3h 
+- Victor del Valle | 8h 
 
 # 24/05/2016
 - Victor del Valle | 2h
