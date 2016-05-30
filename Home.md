@@ -11,9 +11,11 @@
 
 # 30/05/2016
 - Gerard Duch | 0.5h 
+- Oriol Mominó | 3h
 
 # 29/05/2016
 - Gerard Duch | 8h 
+- Oriol Mominó | 5h
 
 # 28/05/2016
 - Victor del Valle | 8h 
