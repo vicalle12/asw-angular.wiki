@@ -1,13 +1,14 @@
 # Dificultades
 * **Angular:** Nos ha costado mucho empezar con Angular ya que no teníamos conocimientos previos y no entendíamos la estructura que hacía funcionar el proyecto.
 
-* **Login:** Hemos encontrado dificultades para hacer el login, guardar el token. Para poder usarla despues para hacer los post de contributions y de comments.
+* **Login:** Hemos encontrado dificultades para hacer el login, guardar el token (explicado en el siguiente punto). Para poder usarla despues para hacer los post de contributions y de comments.
+
+* **Guardar token en localStorage:** Hemos encontrado dificultades a la hora de guardar el token del user en el localStorage, al acceder nos salía null.
 
 * **GET dentro de otro GET:** Hemos encontrado dificultades a la hora de hacer get dentro de un ng-repeat. Para por ejemplo coger las replies de un comentario (que ya era una lista). O para coger el nombre del usuario de una contribucion dentro de la lista de contribuciones. 
 
 * **Codificar a base 64:** Hemos encontrado dificultades a la hora de pasar el id del token a base 64. Ha sido muy dificil encontrar la función correcta que nos lo hiciera.
 
-* **Guardar token en localStorage:** Hemos encontrado dificultades a la hora de guardar el token del user en el localStorage, al acceder nos salía null.
 
 
 # 29/05/2016
