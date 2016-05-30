@@ -5,6 +5,14 @@
 
 * **GET dentro de otro GET:** Hemos encontrado dificultades a la hora de hacer get dentro de un ng-repeat. Para por ejemplo coger las replies de un comentario (que ya era una lista). O para coger el nombre del usuario de una contribucion dentro de la lista de contribuciones. 
 
+* **Codificar a base 64:** Hemos encontrado dificultades a la hora de pasar el id del token a base 64. Ha sido muy dificil encontrar la función correcta que nos lo hiciera.
+
+* **Guardar token en localStorage:** Hemos encontrado dificultades a la hora de guardar el token del user en el localStorage, al acceder nos salía null.
+
+
+# 29/05/2016
+- Gerard Duch | 8h 
+
 # 28/05/2016
 - Victor del Valle | 8h 
 
@@ -16,8 +24,8 @@
 
 # 22/05/2016
 - Victor del Valle | 2h
-- Gerard Duch | tu sabras junto fleix
-- Felix Hortelano | tu sabras junto gerard
+- Gerard Duch | 2h
+- Felix Hortelano | ???
 
 # 17/05/2016
 - Victor del Valle | 1h
