@@ -9,7 +9,8 @@
 
 * **Codificar a base 64:** Hemos encontrado dificultades a la hora de pasar el id del token a base 64. Ha sido muy dificil encontrar la función correcta que nos lo hiciera.
 
-
+# 30/05/2016
+- Gerard Duch | 0.5h 
 
 # 29/05/2016
 - Gerard Duch | 8h 
