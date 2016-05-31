@@ -1,3 +1,5 @@
+Link entrega desplegada: [http://asw.delnido.es/](http://asw.delnido.es/)
+
 # Dificultades
 * **Angular:** Nos ha costado mucho empezar con Angular ya que no teníamos conocimientos previos y no entendíamos la estructura que hacía funcionar el proyecto.
 
